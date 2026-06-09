@@ -2,6 +2,24 @@
 
 Defensive security CLI for parsing Linux auth logs and web access logs, detecting common blue-team signals, and producing readable Markdown or HTML reports.
 
+## Preview
+
+```text
+$ python analyze.py --log samples/auth.log --type auth --output report.md
+
+[+] Parsed 8 events
+[!] MEDIUM    Brute force: 203.0.113.10 - 5 failed attempts in 10 min
+[+] Report saved -> report.md
+
+$ python analyze.py --log samples/nginx_access.log --type nginx --output report.html --format html
+
+[+] Parsed 25 events
+[!] HIGH      Suspicious UA: 198.51.100.23 - Nikto/2.5.0
+[!] HIGH      IOC match: 203.0.113.66 (known bad IP)
+[!] MEDIUM    Error flood: 198.51.100.50 - 20 HTTP 403/404 hits in 5 min
+[+] Report saved -> report.html
+```
+
 ## Features
 
 - SSH auth parser for failed passwords, accepted logins, and invalid users.
