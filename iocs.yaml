@@ -1,0 +1,7 @@
+bad_ips:
+  - 203.0.113.66
+  - 198.51.100.23/32
+
+bad_domains:
+  - evil.example.com
+  - c2.example.net

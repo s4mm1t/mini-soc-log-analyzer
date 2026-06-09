@@ -1,0 +1,23 @@
+brute_force:
+  threshold: 5
+  window_minutes: 10
+  critical_threshold: 100
+
+error_flood:
+  threshold: 20
+  window_minutes: 5
+  statuses:
+    - 403
+    - 404
+
+suspicious_user_agents:
+  - nikto
+  - sqlmap
+  - masscan
+  - zgrab
+  - python-requests
+  - go-http-client
+  - curl/
+  - curl-scan
+
+iocs_path: iocs.yaml

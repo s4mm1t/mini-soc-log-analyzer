@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+._*
+**/._*
+.__*
+**/.__*
+report_*.md
+report_*.html
